@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "blendbake"
+version = "1.7.1"
+name = "BlendBake"
+tagline = "Bake high-poly tangent normals and apply them to a low-poly mesh"
+maintainer = "Baoz"
+type = "add-on"
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Export normal maps to the selected folder"
